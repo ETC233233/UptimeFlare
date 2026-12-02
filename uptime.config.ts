@@ -16,7 +16,6 @@ const pageConfig: PageConfig = {
       "assets",
       "cdn1",
       "cdn2",
-      "cdn3",
       "dl",
       "dlcdn",
       "apicdn",
@@ -111,26 +110,6 @@ const workerConfig: WorkerConfig = {
       "name": "Assets CDN 2",
       "method": "GET",
       "target": "https://assets.cdn2.sadcgame.top/",
-      "tooltip": "HTTP reachability only; not functional health or download integrity.",
-      "expectedCodes": [
-        200,
-        204,
-        301,
-        302,
-        307,
-        308,
-        401,
-        403,
-        404,
-        405
-      ],
-      "timeout": 10000
-    },
-    {
-      "id": "cdn3",
-      "name": "Assets CDN 3",
-      "method": "GET",
-      "target": "https://assets.cdn3.sadcgame.top/",
       "tooltip": "HTTP reachability only; not functional health or download integrity.",
       "expectedCodes": [
         200,
